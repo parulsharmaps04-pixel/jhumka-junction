@@ -1,0 +1,176 @@
+
+@font-face {
+    font-family: 'PlayFair_Regular';
+    src: url('https://assets.cltstatic.com/fonts/maatran/PlayfairDisplay-Regular.woff2') format('woff2'),
+         url('https://assets.cltstatic.com/fonts/maatran/PlayfairDisplay-Regular.woff') format('woff'),
+		 url('https://assets.cltstatic.com/fonts/maatran/PlayfairDisplay-Regular.ttf') format('ttf');
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'PlayFair_Medium';
+    src: url('https://assets.cltstatic.com/fonts/maatran/PlayfairDisplay-Medium.woff2') format('woff2'),
+         url('https://assets.cltstatic.com/fonts/maatran/PlayfairDisplay-Medium.woff') format('woff'),
+		 url('https://assets.cltstatic.com/fonts/maatran/PlayfairDisplay-Medium.ttf') format('ttf');
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'PlayFair_Bold';
+    src: url('https://assets.cltstatic.com/fonts/maatran/PlayfairDisplay-Bold.woff2') format('woff2'),
+         url('https://assets.cltstatic.com/fonts/maatran/PlayfairDisplay-Bold.woff') format('woff'),
+		 url('https://assets.cltstatic.com/fonts/maatran/PlayfairDisplay-Bold.ttf') format('ttf');
+    font-style: normal;
+    font-display: Swap;
+}
+
+@font-face {
+    font-family: 'PlayFair_Medium_Italic';
+    src: url('https://assets.cltstatic.com/fonts/maatran/PlayfairDisplay-MediumItalic.woff2') format('woff2'),
+         url('https://assets.cltstatic.com/fonts/maatran/PlayfairDisplay-MediumItalic.woff') format('woff'),
+		 url('https://assets.cltstatic.com/fonts/maatran/PlayfairDisplay-MediumItalic.ttf') format('ttf');
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'LibreBaskerville-Bold';
+    src: url('https://assets.cltstatic.com/fonts/maatran/LibreBaskerville-Bold.woff2') format('woff2'),
+         url('https://assets.cltstatic.com/fonts/maatran/LibreBaskerville-Bold.woff') format('woff'),
+		 url('https://assets.cltstatic.com/fonts/maatran/LibreBaskerville-Bold.ttf') format('ttf');
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'LibreBaskerville-Italic';
+    src: url('https://assets.cltstatic.com/fonts/maatran/LibreBaskerville-Italic.woff2') format('woff2'),
+         url('https://assets.cltstatic.com/fonts/maatran/LibreBaskerville-Italic.woff') format('woff'),
+		 url('https://assets.cltstatic.com/fonts/maatran/LibreBaskerville-Italic.ttf') format('ttf');
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'LibreBaskerville-Regular';
+    src: url('https://assets.cltstatic.com/fonts/maatran/LibreBaskerville-Regular.woff2') format('woff2'),
+         url('https://assets.cltstatic.com/fonts/maatran/LibreBaskerville-Regular.woff') format('woff'),
+		 url('https://assets.cltstatic.com/fonts/maatran/LibreBaskerville-Regular.ttf') format('ttf');
+    font-style: normal;
+    font-display: Swap;
+}
+
+
+
+@font-face {
+  font-family: 'InterBold';
+  src: url('https://assets.cltstatic.com/fonts/maatran/Inter-Bold.woff2')
+      format('woff2'),
+    url('https://assets.cltstatic.com/fonts/maatran/Inter-Bold.woff')
+      format('woff'),
+    url('https://assets.cltstatic.com/fonts/maatran/Inter-Bold.ttf')
+      format('ttf');
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'InterRegular';
+  src: url('https://assets.cltstatic.com/fonts/maatran/Inter-Regular.woff2')
+      format('woff2'),
+    url('https://assets.cltstatic.com/fonts/maatran/Inter-Regular.woff')
+      format('woff'),
+    url('https://assets.cltstatic.com/fonts/maatran/Inter-Regular.ttf')
+      format('ttf');
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'InterSemiBold';
+  src: url('https://assets.cltstatic.com/fonts/maatran/Inter-SemiBold.woff2')
+      format('woff2'),
+    url('https://assets.cltstatic.com/fonts/maatran/Inter-SemiBold.woff')
+      format('woff'),
+    url('https://assets.cltstatic.com/fonts/maatran/Inter-SemiBold.ttf')
+      format('ttf');
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'InterMedium';
+  src: url('https://assets.cltstatic.com/fonts/maatran/Inter-Medium.woff2')
+      format('woff2'),
+    url('https://assets.cltstatic.com/fonts/maatran/Inter-Medium.woff')
+      format('woff'),
+    url('https://assets.cltstatic.com/fonts/maatran/Inter-Medium.ttf')
+      format('ttf');
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'KaushanRegular';
+  src: url('https://assets.cltstatic.com/fonts/maatran/kaushanscript-regular.woff2')
+      format('woff2'),
+    url('https://assets.cltstatic.com/fonts/maatran/kaushanscript-regular.woff')
+      format('woff'),
+    url('https://assets.cltstatic.com/fonts/maatran/kaushanscript-regular.ttf')
+      format('ttf');
+  font-display: swap;
+}
+
+
+@font-face {
+  font-family: 'TelmaRegular';
+  src: url('https://assets.cltstatic.com/fonts/maatran/Telma-Regular.woff2')
+      format('woff2'),
+    url(' https://assets.cltstatic.com/fonts/maatran/Telma-Regular.woff')
+      format('woff'),
+    url(' https://assets.cltstatic.com/fonts/maatran/Telma-Regular.ttf')
+      format('ttf');
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'NotoSansDevanagariSemiBold';
+  src: url('http://assets.cltstatic.com/fonts/maatran/NotoSansDevanagari-SemiBold.woff2')
+      format('woff2'),
+    url('http://assets.cltstatic.com/fonts/maatran/NotoSansDevanagari-SemiBold.woff')
+      format('woff'),
+    url('http://assets.cltstatic.com/fonts/maatran/NotoSansDevanagari-SemiBold.ttf')
+      format('ttf');
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'NotoSansDevanagariBold';
+  src: url('http://assets.cltstatic.com/fonts/maatran/NotoSansDevanagari-Bold.woff2')
+      format('woff2'),
+    url('http://assets.cltstatic.com/fonts/maatran/NotoSansDevanagari-Bold.woff')
+      format('woff'),
+    url('http://assets.cltstatic.com/fonts/maatran/NotoSansDevanagari-Bold.ttf')
+      format('ttf');
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'NotoSansDevanagariRegular';
+  src: url('http://assets.cltstatic.com/fonts/maatran/NotoSansDevanagari-Regular.woff2')
+      format('woff2'),
+    url('http://assets.cltstatic.com/fonts/maatran/NotoSansDevanagari-Regular.woff')
+      format('woff'),
+    url('http://assets.cltstatic.com/fonts/maatran/NotoSansDevanagari-Regular.ttf')
+      format('ttf');
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'NotoSansDevanagariMedium';
+  src: url('http://assets.cltstatic.com/fonts/maatran/NotoSansDevanagari-Medium.woff2')
+      format('woff2'),
+    url('http://assets.cltstatic.com/fonts/maatran/NotoSansDevanagari-Medium.woff')
+      format('woff'),
+    url('http://assets.cltstatic.com/fonts/maatran/NotoSansDevanagari-Medium.ttf')
+      format('ttf');
+  font-display: swap;
+}
+
